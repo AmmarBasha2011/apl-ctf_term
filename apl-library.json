@@ -1,20 +1,20 @@
 {
-  "name": "ctf_term",
-  "package": "ctf-term",
-  "version": "1.0.0",
-  "title": "مكتبة ctf_term — مكتبة ctfterm للغة APL للغة APL",
-  "description": "مكتبة ctfterm للغة APL. كلمات عربية للغة APL تلف حزمة ctfterm.",
-  "entry": "ctf_term_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ctf-term"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ctf_term"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ctf_term"
+ "name": "ctf_term",
+ "package": "ctf-term",
+ "version": "1.0.0",
+ "title": "مكتبة ctf_term للغة APL",
+ "description": "مكتبة ctfterm للغة APL. كلمات عربية للغة APL تلف حزمة ctfterm.",
+ "entry": "ctf_term_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ctf-term"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ctf_term"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ctf_term"
 }
